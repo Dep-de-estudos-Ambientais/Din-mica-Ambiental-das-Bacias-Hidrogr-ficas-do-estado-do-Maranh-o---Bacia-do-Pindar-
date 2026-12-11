@@ -1,0 +1,17 @@
+{
+  "title": "Atlas Digital — Bacia Hidrográfica do Rio Pindaré",
+  "crs_web": "EPSG:4326",
+  "area_exibida_km2": 40434,
+  "area_fonte": "campo area_km2",
+  "area_total_alternativa_km2": 40442.811628,
+  "municipios": 37,
+  "sedes": 18,
+  "hidrografia": 6422,
+  "potencialidades": 10,
+  "geologia_classes": 7,
+  "solos_classes": 16,
+  "geomorfologia_status": "em revisão; classes geológicas",
+  "simplificacao": false,
+  "orbital_url": "https://deaimesc.projects.earthengine.app/view/dados-bacia-do-pindar",
+  "auditoria": "docs/auditoria.json"
+}
