@@ -6,12 +6,12 @@
   <meta name="description" content="Atlas Digital da Bacia Hidrográfica do Rio Pindaré — Maranhão">
   <meta name="theme-color" content="#143f2d">
   <title>Atlas Digital — Bacia do Rio Pindaré</title>
-  <link rel="stylesheet" href="css/style.css?v=pindare-1">
+  <link rel="stylesheet" href="css/style.css?v=pindare-2">
 </head>
 <body>
 <header class="topbar">
   <button id="menuBtn" class="icon-btn map-only" type="button" aria-label="Abrir ou recolher painel de camadas">☰</button>
-  <div class="brand"><span class="kicker">ATLAS DIGITAL DAS BACIAS HIDROGRÁFICAS DO MARANHÃO</span><h1>Bacia Hidrográfica do Rio Pindaré</h1></div>
+  <div class="brand"><span class="kicker">DINÂMICA AMBIENTAL • MARANHÃO</span><h1>Bacia Hidrográfica do Rio Pindaré</h1></div>
   <nav class="main-nav" aria-label="Navegação principal">
     <button class="nav-btn active" data-view="mapa" type="button"><span class="nav-icon">⌖</span><span class="nav-label">Mapa</span></button>
     <button class="nav-btn" data-view="dados-orbitais" type="button"><span class="nav-icon">◉</span><span class="nav-label">Dados orbitais</span></button>
@@ -26,7 +26,7 @@
       <section class="hero-card">
         <span class="eyebrow">MARANHÃO • BRASIL</span>
         <strong>40.434,00 km²</strong>
-        <span class="muted">Área segundo o campo area_km2 da base</span>
+        <span class="muted">Área informada no limite da bacia</span>
         <div class="mini-stats">
           <span><b>37</b> municípios interceptados</span>
           <span><b>18</b> sedes municipais</span>
@@ -49,25 +49,33 @@
 
       <section class="panel-section">
         <div class="section-head"><h2>Recursos hídricos</h2></div>
-        
-        
+        <label class="layer-item"><input data-layer="rios_principais" type="checkbox" checked><span><b>Rios principais</b><small>Rio Pindaré</small></span></label>
+        <label class="layer-item"><input data-layer="massas_agua" type="checkbox"><span><b>Massas de água</b><small>Lagos e outras superfícies hídricas</small></span></label>
         <label class="layer-item"><input data-layer="hidrografia" type="checkbox"><span><b>Rede hidrográfica</b><small>6.422 trechos • carregamento sob demanda</small></span></label>
       </section>
 
       <section class="panel-section">
         <div class="section-head"><h2>Meio físico</h2></div>
         <label class="layer-item"><input data-layer="geologia" type="checkbox"><span><b>Geologia</b><small>7 unidades</small></span></label>
-        
-        
+        <label class="layer-item"><input data-layer="relevo" type="checkbox"><span><b>Relevo</b><small>11 classes</small></span></label>
+        <label class="layer-item"><input data-layer="hipsometria" type="checkbox"><span><b>Hipsometria</b><small>5 classes altimétricas</small></span></label>
         <label class="layer-item"><input data-layer="solos" type="checkbox"><span><b>Solos</b><small>16 classes de solos</small></span></label>
-        
+        <label class="layer-item"><input data-layer="geodiversidade" type="checkbox"><span><b>Geodiversidade</b><small>266 feições • carregamento sob demanda</small></span></label>
       </section>
 
-      
+      <section class="panel-section">
+        <div class="section-head"><h2>Proteção territorial</h2></div>
+        <label class="layer-item"><input data-layer="terras_indigenas" type="checkbox"><span><b>Terras Indígenas</b><small>6 áreas na base da bacia</small></span></label>
+        <label class="layer-item"><input data-layer="ucs" type="checkbox"><span><b>Unidades de Conservação</b><small>2 UCs com interseção na bacia</small></span></label>
+      </section>
 
-      
+      <section class="panel-section">
+        <div class="section-head"><h2>Uso e planejamento</h2></div>
+        <label class="layer-item"><input data-layer="aptidao" type="checkbox"><span><b>Aptidão agrícola</b><small>5 classes presentes</small></span></label>
+      </section>
 
-      <section class="panel-section"><div class="section-head"><h2>Potencialidades</h2></div><label class="layer-item"><input data-layer="potencialidades" type="checkbox" checked><span><b>Potencialidades</b><small>10 locais cadastrados na base</small></span></label></section><section class="notice"><strong>Base em revisão</strong><p>O arquivo de geomorfologia apresenta classes geológicas e aguarda confirmação temática.</p></section><section class="panel-section">
+      <section class="panel-section"><div class="section-head"><h2>Potencialidades</h2></div><label class="layer-item"><input data-layer="potencialidades" type="checkbox"><span><b>Potencialidades</b><small>10 locais cadastrados na bacia</small></span></label></section>
+      <section class="panel-section">
         <div class="section-head"><h2>Transparência temática</h2></div>
         <input id="thematicOpacity" type="range" min="25" max="85" value="62" step="1" style="width:100%">
         <small class="muted">Ajusta a opacidade das camadas poligonais temáticas ativas.</small>
@@ -79,27 +87,27 @@
 
       <section class="panel-section"><div class="section-head"><h2>Buscar município</h2></div><div class="search-row"><select id="municipioSelect" class="select"><option value="">Selecione...</option></select><button id="zoomMunicipioBtn" type="button" class="primary-btn">Ir</button></div></section>
       <section id="legendPanel" class="panel-section legend-panel hidden"><div class="section-head"><h2>Legenda</h2></div><div id="legendContent"></div></section>
-      <section class="notice"><strong>Desempenho</strong><p>As camadas mais pesadas são carregadas somente quando ativadas. Os vetores foram convertidos para WGS84, sem simplificação de contornos nesta preparação.</p></section>
+      <section class="notice"><strong>Desempenho</strong><p>As camadas mais pesadas são carregadas somente quando ativadas. As bases em WGS84 preservam o detalhamento dos arquivos fornecidos; os temas mais pesados são carregados sob demanda.</p></section>
     </div>
   </aside>
   <main id="map" aria-label="Mapa interativo da Bacia Hidrográfica do Rio Pindaré"></main>
-  <div id="mapError" class="map-error hidden" role="alert"><strong>Aviso do Atlas</strong><span id="mapErrorText">Verifique a conexão e recarregue a página.</span></div>
+  <div id="mapError" class="map-error hidden" role="alert"><strong>Não foi possível iniciar o mapa.</strong><span id="mapErrorText">Verifique a conexão e recarregue a página.</span></div>
   <div id="loading" class="loading hidden" role="status">Carregando camada…</div>
   <div class="source-badge">Base: Esri World Imagery / OpenStreetMap • Dados: base vetorial do estudo</div>
 </section>
 
 <section id="viewDadosOrbitais" class="app-view page-view" data-view-panel="dados-orbitais">
   <div class="page-container orbital-page">
-    <div class="page-heading"><div><span class="eyebrow">GOOGLE EARTH ENGINE</span><h2>Dados Orbitais e Séries Temporais</h2><p>Acesse o aplicativo orbital da Bacia do Rio Pindaré para explorar o uso e cobertura da terra e a dinâmica da água.</p></div></div>
+    <div class="page-heading"><div><span class="eyebrow">GOOGLE EARTH ENGINE</span><h2>Dados Orbitais e Séries Temporais</h2><p>Explore o uso e cobertura da terra e a dinâmica da água no aplicativo orbital da Bacia do Rio Pindaré.</p></div></div>
     <div class="feature-grid">
-      <article class="feature-card"><span class="feature-icon">▦</span><div><strong>Uso e Cobertura</strong><small>MapBiomas • aplicativo orbital externo</small></div></article>
+      <article class="feature-card"><span class="feature-icon">▦</span><div><strong>Uso e Cobertura</strong><small>MapBiomas • 1985–2024 • aplicativo orbital</small></div></article>
       <article class="feature-card"><span class="feature-icon">≈</span><div><strong>Dinâmica da Água</strong><small>Superfície anual, comparação entre anos e frequência da água</small></div></article>
-      <article class="feature-card"><span class="feature-icon">↔</span><div><strong>Comparação espacial</strong><small>Comparação no aplicativo externo</small></div></article>
+      <article class="feature-card"><span class="feature-icon">↔</span><div><strong>Comparação espacial</strong><small>Swipe e lado a lado</small></div></article>
     </div>
     <div class="earthengine-shell" style="margin-top:18px">
-      <div class="earthengine-toolbar"><div><span class="status-dot"></span><div><strong>Dados Orbitais — Bacia do Rio Pindaré</strong><small>Google Earth Engine</small></div></div><a href="https://deaimesc.projects.earthengine.app/view/dados-bacia-do-pindar" target="_blank" rel="noopener noreferrer">Abrir em nova aba </a></div>
+      <div class="earthengine-toolbar"><div><span class="status-dot"></span><div><strong>Dados Orbitais — Bacia do Rio Pindaré</strong><small>Google Earth Engine</small></div></div><a href="https://deaimesc.projects.earthengine.app/view/dados-bacia-do-pindar" target="_blank" rel="noopener noreferrer">Abrir em nova aba ↗</a></div>
       <iframe id="earthEngineFrame" src="https://deaimesc.projects.earthengine.app/view/dados-bacia-do-pindar" title="Dados Orbitais da Bacia Hidrográfica do Rio Pindaré" loading="lazy" allowfullscreen></iframe>
-      <div class="iframe-fallback"><strong>Problemas para visualizar?</strong><span>Abra a análise diretamente no Google Earth Engine.</span><a class="secondary-link" href="https://deaimesc.projects.earthengine.app/view/dados-bacia-do-pindar" target="_blank" rel="noopener noreferrer">Abrir Earth Engine </a></div>
+      <div class="iframe-fallback"><strong>Problemas para visualizar?</strong><span>Abra a análise diretamente no Google Earth Engine.</span><a class="secondary-link" href="https://deaimesc.projects.earthengine.app/view/dados-bacia-do-pindar" target="_blank" rel="noopener noreferrer">Abrir Earth Engine ↗</a></div>
     </div>
   </div>
 </section>
@@ -115,16 +123,16 @@
     </div>
 
     <div class="metric-grid">
-      <article class="metric-card"><span>Área da bacia</span><strong>40.434,00 km²</strong><small>Campo area_km2 da base fornecida</small></article>
+      <article class="metric-card"><span>Área da bacia</span><strong>40.434,00 km²</strong><small>Campo area_km2 do limite fornecido</small></article>
       <article class="metric-card"><span>Municípios</span><strong>37</strong><small>Feições municipais recortadas</small></article>
       <article class="metric-card"><span>Sedes</span><strong>18</strong><small>Pontos de sedes municipais</small></article>
       <article class="metric-card"><span>Hidrografia</span><strong>6.422</strong><small>Trechos vetoriais</small></article>
     </div>
 
     <div class="about-grid">
-      <article class="content-card"><h3>Meio físico</h3><p>Geologia e solos, com classificação extraída dos atributos das bases fornecidas. A geomorfologia permanece em revisão.</p></article>
-      <article class="content-card"><h3>Território</h3><p>Limite da bacia, 37 recortes municipais e 18 sedes, permitindo relacionar os fenômenos ambientais à organização territorial.</p></article>
-      <article class="content-card"><h3>Planejamento</h3><p>Consulta a dez locais de potencialidades e integração com o módulo orbital, como apoio à leitura ambiental e territorial.</p></article>
+      <article class="content-card"><h3>Meio físico</h3><p>Geologia, relevo, hipsometria, solos e geodiversidade, com simbologias temáticas adaptadas a partir das representações cartográficas do estudo.</p></article>
+      <article class="content-card"><h3>Território</h3><p>Municípios, sedes municipais, Terras Indígenas e Unidades de Conservação, permitindo relacionar os fenômenos ambientais à organização territorial da bacia.</p></article>
+      <article class="content-card"><h3>Planejamento</h3><p>Aptidão agrícola e integração com dados de Uso e Cobertura da Terra, apoiando leituras territoriais e ambientais voltadas ao planejamento.</p></article>
     </div>
 
     <section class="functionality-section" aria-labelledby="functionalityTitle">
@@ -136,18 +144,18 @@
 
       <div class="functionality-grid">
         <article class="function-card"><span class="function-icon">◫</span><div><strong>Mapas-base</strong><p>Alternância entre imagem de satélite World Imagery e mapa cartográfico OpenStreetMap, conforme a necessidade de interpretação.</p></div></article>
-        <article class="function-card"><span class="function-icon">▦</span><div><strong>Controle de camadas</strong><p>Ativação individual de limites, sedes, hidrografia, geologia, solos e potencialidades.</p></div></article>
+        <article class="function-card"><span class="function-icon">▦</span><div><strong>Controle de camadas</strong><p>Ativação individual de limites, hidrografia, massas de água, meio físico, proteção territorial e informações de planejamento.</p></div></article>
         <article class="function-card"><span class="function-icon">◎</span><div><strong>Referências sempre visíveis</strong><p>Limite da bacia, municípios e sedes permanecem acima das camadas temáticas quando ativados, facilitando a localização espacial das informações.</p></div></article>
         <article class="function-card"><span class="function-icon">◒</span><div><strong>Transparência temática</strong><p>Controle de opacidade das camadas poligonais para sobreposição e comparação entre diferentes temas sem perder o contexto do mapa-base.</p></div></article>
         <article class="function-card"><span class="function-icon">⌖</span><div><strong>Consulta espacial</strong><p>Pop-ups de identificação, legenda temática e busca por município com aproximação automática da área selecionada.</p></div></article>
-        <article class="function-card"><span class="function-icon">≈</span><div><strong>Recursos hídricos</strong><p>Visualização dos 6.422 trechos da rede hidrográfica fornecida para a bacia.</p></div></article>
-        <article class="function-card"><span class="function-icon">◉</span><div><strong>Dados orbitais e séries temporais</strong><p>Acesso ao aplicativo orbital do Pindaré para consulta de uso e cobertura da terra e dinâmica da água.</p></div></article>
-        <article class="function-card"><span class="function-icon">↔</span><div><strong>Comparação temporal</strong><p>Acesso ao aplicativo externo do Earth Engine. As ferramentas de comparação dependem dos recursos disponíveis nesse aplicativo.</p></div></article>
+        <article class="function-card"><span class="function-icon">≈</span><div><strong>Recursos hídricos</strong><p>Visualização dos rios principais, rede hidrográfica completa e massas de água, permitindo analisar a estrutura hídrica da bacia em diferentes níveis de detalhe.</p></div></article>
+        <article class="function-card"><span class="function-icon">◉</span><div><strong>Dados orbitais e séries temporais</strong><p>Integração com o Google Earth Engine para Uso e Cobertura da Terra e Dinâmica da Água, com séries históricas de 1985 a 2024.</p></div></article>
+        <article class="function-card"><span class="function-icon">↔</span><div><strong>Comparação temporal</strong><p>Nos dados orbitais, o usuário pode comparar anos, utilizar visualização Swipe ou lado a lado, consultar áreas, mudanças e transições e analisar a frequência histórica da água.</p></div></article>
         <article class="function-card"><span class="function-icon">▣</span><div><strong>Desempenho e responsividade</strong><p>Camadas vetoriais mais pesadas são carregadas sob demanda e a interface é adaptada para computadores, tablets e celulares.</p></div></article>
       </div>
     </section>
 
-    <p class="source-note">Bases fornecidas em SIRGAS 2000 (EPSG:4674), convertidas para WGS84 (EPSG:4326). A área de 40.434,00 km² reproduz o campo area_km2; o campo area_total registra 40.442,81 km². Os valores aguardam harmonização com a referência técnica do estudo. Simbologia ilustrativa, adaptada por classe. A classificação de geomorfologia requer revisão.</p>
+    <p class="source-note">Bases geográficas do estudo em WGS84 (EPSG:4326), preparadas para navegação web. As séries orbitais são processadas no Google Earth Engine. A geomorfologia permanece pendente de revisão temática. A área exibida segue o campo area_km2; as divergências de atributos estão documentadas na auditoria.</p>
 
     <footer class="site-footer" aria-label="Créditos de produção da página">
       <div class="footer-heading">
@@ -155,9 +163,27 @@
         <h3>Créditos de produção da página</h3>
       </div>
 
-      <div class="footer-grid"><div class="footer-credit-group"><h4>Referência institucional</h4><p>Departamento de Estudos Ambientais — IMESC</p><p>Atlas Digital das Bacias Hidrográficas do Maranhão</p></div><div class="footer-credit-group"><h4>Créditos técnicos</h4><p>A equipe de autoria, as fontes e as datas das bases deverão ser validadas antes da publicação institucional.</p></div></div></footer>
+      <div class="footer-grid">
+        <div class="footer-credit-group">
+          <h4>Dados técnicos e científicos</h4>
+          <ul>
+            <li><strong>Cristiane Mouzinho Costa Avelar</strong><span>Pesquisadora do Departamento de Estudos Ambientais — DEA/IMESC</span></li>
+            <li><strong>Danyella Vale Barros França</strong><span>Pesquisadora do Departamento de Estudos Ambientais — DEA/IMESC</span></li>
+            <li><strong>Dayana Serra Maciel</strong><span>Pesquisadora do Departamento de Estudos Ambientais — DEA/IMESC</span></li>
+            <li><strong>Ricardo Gonçalves Santana</strong><span>Pesquisador do Departamento de Estudos Ambientais — DEA/IMESC</span></li>
+          </ul>
+        </div>
+
+        <div class="footer-credit-group footer-development">
+          <h4>Elaboração das funcionalidades e desenvolvimento da aplicação</h4>
+          <ul>
+            <li><strong>Ronald Bruno da S. Pereira</strong><span>Chefe do Departamento de Estudos Ambientais — DEA/IMESC</span></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
   </div>
 </section>
-<script src="js/app.js?v=pindare-1"></script>
-<script src="js/maplibre-loader.js?v=pindare-1"></script>
+<script src="js/app.js?v=pindare-2"></script>
+<script src="js/maplibre-loader.js?v=pindare-2"></script>
 </body></html>
