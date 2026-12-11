@@ -1,0 +1,191 @@
+{
+  "arquivos": [
+    {
+      "arquivo_original": "Limite da Bacia do Pindaré(1).geojson",
+      "camada": "bacia",
+      "feicoes": 1,
+      "crs_origem": "EPSG:4674",
+      "crs_saida": "EPSG:4326",
+      "invalidas_origem": 0,
+      "motivos_invalidade": [],
+      "invalidas_saida": 0,
+      "bytes_saida": 532009,
+      "extensao": [
+        -47.30549639999998,
+        -5.915305399999974,
+        -44.765963899999974,
+        -3.034082500000014
+      ],
+      "tipos": {
+        "MultiPolygon": 1
+      }
+    },
+    {
+      "arquivo_original": "Malha Municípal.geojson",
+      "camada": "municipios",
+      "feicoes": 37,
+      "crs_origem": "EPSG:4674",
+      "crs_saida": "EPSG:4326",
+      "invalidas_origem": 0,
+      "motivos_invalidade": [],
+      "invalidas_saida": 0,
+      "bytes_saida": 5542121,
+      "extensao": [
+        -47.30549639999998,
+        -5.915305399999974,
+        -44.765963899999974,
+        -3.034082500000014
+      ],
+      "tipos": {
+        "MultiPolygon": 37
+      }
+    },
+    {
+      "arquivo_original": "Sedes Municipais(1).geojson",
+      "camada": "sedes",
+      "feicoes": 18,
+      "crs_origem": "EPSG:4674",
+      "crs_saida": "EPSG:4326",
+      "invalidas_origem": 0,
+      "motivos_invalidade": [],
+      "invalidas_saida": 0,
+      "bytes_saida": 4215,
+      "extensao": [
+        -47.017225,
+        -5.588915,
+        -45.001307,
+        -3.214563
+      ],
+      "tipos": {
+        "Point": 18
+      }
+    },
+    {
+      "arquivo_original": "Hidrografia Bacia do Pindaré.geojson",
+      "camada": "hidrografia",
+      "feicoes": 6422,
+      "crs_origem": "EPSG:4674",
+      "crs_saida": "EPSG:4326",
+      "invalidas_origem": 0,
+      "motivos_invalidade": [],
+      "invalidas_saida": 0,
+      "bytes_saida": 10806317,
+      "extensao": [
+        -47.29451521810279,
+        -5.909690486226907,
+        -44.936066012136735,
+        -3.036882330455114
+      ],
+      "tipos": {
+        "MultiLineString": 6422
+      }
+    },
+    {
+      "arquivo_original": "Geologia da Bacia do Pindaré.geojson",
+      "camada": "geologia",
+      "feicoes": 7,
+      "crs_origem": "EPSG:4674",
+      "crs_saida": "EPSG:4326",
+      "invalidas_origem": 0,
+      "motivos_invalidade": [],
+      "invalidas_saida": 0,
+      "bytes_saida": 8643137,
+      "extensao": [
+        -47.30549640073834,
+        -5.915305399117352,
+        -44.76596390079183,
+        -3.034082499452737
+      ],
+      "tipos": {
+        "MultiPolygon": 7
+      }
+    },
+    {
+      "arquivo_original": "Solos da Bacia do Pindaré.geojson",
+      "camada": "solos",
+      "feicoes": 16,
+      "crs_origem": "EPSG:4674",
+      "crs_saida": "EPSG:4326",
+      "invalidas_origem": 7,
+      "motivos_invalidade": [
+        "Ring Self-intersection[-44.895778294 -3.16890839599997]",
+        "Ring Self-intersection[-45.0763193459999 -3.12509457599999]",
+        "Ring Self-intersection[-45.2804812969999 -3.62146122099991]",
+        "Ring Self-intersection[-45.7217453849999 -3.82104328599995]",
+        "Ring Self-intersection[-45.16044638 -3.33453435899995]",
+        "Ring Self-intersection[-45.4630902929999 -3.79332337399995]",
+        "Ring Self-intersection[-45.341990869 -3.44743245999994]"
+      ],
+      "invalidas_saida": 0,
+      "bytes_saida": 3690891,
+      "extensao": [
+        -47.3054964,
+        -5.734413,
+        -44.76596389999993,
+        -3.034082499999945
+      ],
+      "tipos": {
+        "MultiPolygon": 16
+      }
+    },
+    {
+      "arquivo_original": "Potencialidades.geojson",
+      "camada": "potencialidades",
+      "feicoes": 10,
+      "crs_origem": "EPSG:4674",
+      "crs_saida": "EPSG:4326",
+      "invalidas_origem": 0,
+      "motivos_invalidade": [],
+      "invalidas_saida": 0,
+      "bytes_saida": 1956,
+      "extensao": [
+        -47.00895360399994,
+        -5.64810919599995,
+        -44.99975548499998,
+        -3.219680660999927
+      ],
+      "tipos": {
+        "Point": 10
+      }
+    },
+    {
+      "arquivo_original": "Geomofologia da Bacia do Pindaré.geojson",
+      "camada": "geomorfologia",
+      "feicoes": 7,
+      "crs_origem": "EPSG:4674",
+      "crs_saida": "EPSG:4326",
+      "invalidas_origem": 0,
+      "motivos_invalidade": [],
+      "invalidas_saida": 0,
+      "bytes_saida": null,
+      "extensao": [
+        -47.305496399838944,
+        -5.915305399824319,
+        -44.76596390021376,
+        -3.034082499907413
+      ],
+      "tipos": {
+        "MultiPolygon": 7
+      }
+    }
+  ],
+  "verificacoes": {
+    "area_geometrica_utm_km2": 40434.00145458439,
+    "area_campo_area_km2": 40434.0,
+    "area_campo_area_total": 40442.811628,
+    "geomorfologia_classes_iguais_geologia": true,
+    "sem_simplificacao": true,
+    "geologia": {
+      "area_intersecao_bacia_km2": 39882.12622700208,
+      "area_sem_cobertura_km2": 551.8752275826607,
+      "area_sobreposicao_interna_km2": -1.678466796875e-10
+    },
+    "solos": {
+      "area_intersecao_bacia_km2": 33329.99342210675,
+      "area_sem_cobertura_km2": 7104.008032474283,
+      "area_sobreposicao_interna_km2": 3.4332275390625e-11
+    },
+    "sedes_fora_limite": 0,
+    "potencialidades_fora_limite": 0
+  }
+}

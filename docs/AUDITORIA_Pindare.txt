@@ -1,0 +1,59 @@
+AUDITORIA — ATLAS DIGITAL DAS BACIAS HIDROGRÁFICAS DO MARANHÃO
+Bacia Hidrográfica do Rio Pindaré — 10/12/2026
+
+FONTES
+Oito GeoJSONs enviados pelo usuário nesta conversa. Não foram adicionadas bases externas.
+A interface e a arquitetura estática foram adaptadas do Atlas Mearim v8.
+
+PREPARAÇÃO
+CRS de origem declarado: SIRGAS 2000 (EPSG:4674), já em longitude/latitude.
+Transformação para WGS84 (EPSG:4326), sem simplificação nem arredondamento de vértices.
+Os atributos originais foram preservados e campos padronizados foram acrescentados.
+Sete feições de solos inválidas foram corrigidas com make_valid.
+Nenhuma classe foi inventada e áreas sem cobertura temática foram mantidas.
+
+INVENTÁRIO
+bacia: 1 feições; inválidas na origem: 0; inválidas após preparo: 0; tamanho web: 532009 bytes.
+municipios: 37 feições; inválidas na origem: 0; inválidas após preparo: 0; tamanho web: 5542121 bytes.
+sedes: 18 feições; inválidas na origem: 0; inválidas após preparo: 0; tamanho web: 4215 bytes.
+hidrografia: 6422 feições; inválidas na origem: 0; inválidas após preparo: 0; tamanho web: 10806317 bytes.
+geologia: 7 feições; inválidas na origem: 0; inválidas após preparo: 0; tamanho web: 8643137 bytes.
+solos: 16 feições; inválidas na origem: 7; inválidas após preparo: 0; tamanho web: 3690891 bytes.
+potencialidades: 10 feições; inválidas na origem: 0; inválidas após preparo: 0; tamanho web: 1956 bytes.
+geomorfologia: 7 feições; inválidas na origem: 0; inválidas após preparo: 0; tamanho web: não publicada bytes.
+
+ÁREA DA BACIA
+O campo area_km2 contém 40.434,00 km² e foi utilizado na interface.
+O cálculo da geometria em SIRGAS 2000 / UTM 23S retorna aproximadamente 40.434,001 km².
+O campo area_total contém 40.442,811628 km²; a divergência permanece documentada.
+O cálculo em UTM não substitui validação da referência metodológica do estudo.
+
+COBERTURA DOS TEMAS
+Geologia: aproximadamente 551,88 km² do limite não cobertos pela base enviada.
+Solos: aproximadamente 7.104,01 km² do limite não cobertos pela base enviada.
+Sobreposição interna de classes: desprezível numericamente nos cálculos efetuados.
+As áreas foram medidas em EPSG:31983. A validade não substitui inspeção cartográfica.
+Todas as 18 sedes e os 10 pontos de potencialidades estão cobertos pelo limite.
+
+GEOMORFOLOGIA
+O arquivo nomeado Geomofologia da Bacia do Pindaré.geojson possui NOME_UNIDA com
+as mesmas sete categorias geológicas: Coberturas Lateríticas Maturas, Codó,
+Depósitos Aluvionares, Depósitos de pântanos e mangues, Depósitos flúvio-lagunares,
+Ipixuna e Itapecuru. Isso não comprova classificação geomorfológica.
+Não integrado ao mapa até revisão da origem e da classificação.
+Não se afirma que os arquivos são idênticos: a inconsistência é temática.
+
+SIMBOLOGIA E CRÉDITOS
+Não foram fornecidos arquivos .lyr específicos do Pindaré nesta etapa.
+Cores ilustrativas adaptadas por classe; validar com a simbologia oficial do estudo.
+Nomes individuais da equipe do Mearim não foram transferidos para o Pindaré.
+Validar equipe, fontes, datas e créditos antes da publicação institucional.
+
+VERIFICAÇÕES E LIMITES
+Geometrias e arquivos JSON verificados localmente; todos os GeoJSONs entregues
+possuem menos de 25.000.000 bytes descompactados.
+O código JavaScript foi verificado quanto à sintaxe e às interações com simulador
+MapLibre/DOM. O teste simulado não comprova renderização WebGL ou acesso a tiles.
+Não foi publicado neste turno. Não houve inspeção visual no navegador.
+O app Earth Engine foi integrado pela URL do projeto anterior; sua disponibilidade
+e seus módulos precisam ser confirmados no navegador após a publicação.

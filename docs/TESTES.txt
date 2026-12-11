@@ -1,0 +1,4 @@
+Os testes de interações foram executados antes do empacotamento.
+O simulador em verificar_interacoes.cjs espera a pasta atlas_pindare como subdiretório do diretório atual.
+Sintaxe verificada com node --check para os três scripts.
+Renderização WebGL e recursos externos não foram inspecionados no navegador.
